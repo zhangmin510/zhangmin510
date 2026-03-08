@@ -1,4 +1,4 @@
-# 👋 你好, I'm Zhang Min
+# 👋 你好, I'm ZhangMin.name
 
 ## 个人简介 | About Me
 
@@ -32,11 +32,8 @@
 
 ## 主要项目 | Main Projects
 
-- [项目一 | Project One](#) 
-- [项目二 | Project Two](#)
-- [项目三 | Project Three](#)
-
-> 请将上面“#”处替换为您的项目地址，并填写对应项目简介
+- [项目一 | IoTGW](https://github.com/zhangmin510/IoTGW) 
+- [项目二 | fabric-console](https://github.com/zhangmin510/fabric-console)
 
 ---
 
