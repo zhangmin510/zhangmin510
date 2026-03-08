@@ -16,17 +16,16 @@
 
 ## 工作方向 | Focus
 
-- 后端开发（Python、Java、Go等）
+- 大模型评测
+- 后端开发
 - 分布式系统与微服务架构
 - 云计算与DevOps
-- 数据处理与自动化
 
 ---
-
-- Backend development (Python, Java, Go, etc.)
+- Large Language Models Evaluation
+- Backend development
 - Distributed systems & microservices architecture
 - Cloud computing & DevOps
-- Data processing & automation
 
 ---
 
